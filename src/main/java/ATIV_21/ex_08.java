@@ -5,7 +5,7 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.Scanner;
 
-public class ex_09 {
+public class ex_08 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         String[] codigos = sc.nextLine().split("\\s+");
